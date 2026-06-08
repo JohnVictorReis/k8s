@@ -1,0 +1,6 @@
+# Ignore secret and local env files
+secret.yaml
+.env
+__pycache__/
+*.pyc
+.DS_Store
